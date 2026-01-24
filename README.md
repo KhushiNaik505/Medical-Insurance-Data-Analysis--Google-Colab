@@ -53,5 +53,3 @@ This analysis bridges the gap between **health metrics and financial decision-ma
 
 # Author
 Khushi Anand Naik
-* Add **badges** (Python, Pandas, Jupyter)
-* Rewrite it in a **more professional or more student-friendly tone**
