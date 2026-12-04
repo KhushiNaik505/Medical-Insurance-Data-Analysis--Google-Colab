@@ -2,9 +2,9 @@
 
 Predicting individual medical insurance charges from age, BMI, smoking status and a few other personal attributes, using regression models in scikit-learn.
 
-Best model: tuned Gradient Boosting Regressor, test R² ≈ 0.90, RMSE ≈ 4,260, 5-fold CV R² ≈ 0.84.
+# Best model: tuned Gradient Boosting Regressor, test R² ≈ 0.90, RMSE ≈ 4,260, 5-fold CV R² ≈ 0.84.
 
-Problem
+# Problem
 
 Insurers price policies from a customer's risk profile. This project asks two questions:
 
@@ -14,7 +14,7 @@ Dataset
 
 Medical cost dataset with ~1.3k records and these columns:
 
-Column	Description
+# Column	Description
 age	Age of the primary beneficiary
 sex	Female / male
 bmi	Body mass index
@@ -25,7 +25,7 @@ charges	Yearly medical charges (target)
 
 Duplicate rows were removed before modelling.
 
-Approach
+# Approach
 EDA: distributions, outliers, and a correlation heatmap. Charges are heavily right-skewed, and smokers form a clearly separate, higher-cost group.
 Preprocessing (inside a scikit-learn Pipeline, so no data leakage):
 RobustScaler on age, bmi, children
@@ -36,7 +36,7 @@ Tuning: RandomizedSearchCV (30 iterations, 5-fold) on Gradient Boosting over n_e
 Extras: log-transformed target experiment, predicted-vs-actual and residual plots, and permutation importance.
 Results
 
-Default settings, before tuning:
+# Default settings, before tuning:
 
 Model	MAE	RMSE	Test R²	CV R² (mean)
 Gradient Boosting	2,508	4,263	0.901	0.835
@@ -72,7 +72,7 @@ print(model.predict(sample)[0])   # ≈ 21,112
 
 The model was saved with scikit-learn 1.6.1. Install that version to load it reliably.
 
-Repository contents
+# Repository contents
 File	Purpose
 Medical_Insurance.ipynb	Full analysis and modelling notebook
 medical_insurance_gbr_pipeline.pkl	Trained Gradient Boosting pipeline
@@ -93,6 +93,6 @@ joblib
 
 The notebook reads the dataset from Google Drive in Colab. Update the file path to wherever you store insurance.csv.
 
-Tech stack
+# Tech stack
 
 Python · pandas · NumPy · scikit-learn · Matplotlib · Seaborn
